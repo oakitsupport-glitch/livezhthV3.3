@@ -1,0 +1,3 @@
+
+
+NOTE: speech recognition was not sure about this piece, so some characters may be wrong. Translate only the parts that clearly make sense and do not guess the rest. If nothing makes clear sense in this meeting, output exactly (ฟังไม่ชัด). Never invent words that are not in the Chinese.
